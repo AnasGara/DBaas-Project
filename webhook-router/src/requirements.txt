@@ -11,4 +11,4 @@ rpds-py==2026.9.1
 s3transfer==0.19.3
 six==1.17.0
 typing-extensions==4.16.0
-urllib3==2.8.0
+urllib3==2.8.1
